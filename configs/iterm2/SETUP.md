@@ -24,7 +24,7 @@ Or download from [iterm2.com](https://iterm2.com/downloads.html).
 
 ## 2. Install a Patched Font
 
-- Download and install [Meslo LG M for Powerline](https://github.com/powerline/fonts/blob/master/Meslo%20Slashed/Meslo%20LG%20M%20Regular%20for%20Powerline.ttf) (recommended) or another Powerline font.
+- Download and install [Meslo LG M for Powerline](https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Regular.ttf) (recommended) or another Powerline font.
 - Set the font in iTerm2: Preferences → Profiles → Text → Change Font.
 
 ## 3. Install Zsh and Oh My Zsh
@@ -88,7 +88,7 @@ This will launch an interactive configuration wizard and update your `.p10k.zsh`
 
 ## 8. Text Editor Navigation
 
-- iTerm2: Preferences → Profiles → Keys → Load Preset… → Natural Text Editing
+- iTerm2: Preferences → Profiles → Keys → Key Bindings → Load Preset… → Natural Text Editing
 - Restart iTerm2 for changes to take effect.
 
 ## 9. VS Code Terminal Font (Optional)
