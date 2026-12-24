@@ -4,7 +4,7 @@
 
 - [iTerm2](https://iterm2.com/) (Terminal emulator)
 - [Homebrew](https://brew.sh/) (macOS package manager)
-- [Meslo LG M for Powerline](https://github.com/powerline/fonts) (Recommended patched font)
+- [MesloLGS NF](https://github.com/romkatv/powerlevel10k-media) (Recommended patched font)
 - [Zsh](https://www.zsh.org/) (Shell)
 - [Oh My Zsh](https://ohmyz.sh/) (Zsh configuration framework)
 - [Powerlevel10k](https://github.com/romkatv/powerlevel10k) (Zsh theme)
@@ -24,7 +24,7 @@ Or download from [iterm2.com](https://iterm2.com/downloads.html).
 
 ## 2. Install a Patched Font
 
-- Download and install [Meslo LG M for Powerline](https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Regular.ttf) (recommended) or another Powerline font.
+- Download and install [MesloLGS NF](https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Regular.ttf) (recommended) or another Powerline font.
 - Set the font in iTerm2: Preferences → Profiles → Text → Change Font.
 
 ## 3. Install Zsh and Oh My Zsh
@@ -96,7 +96,7 @@ This will launch an interactive configuration wizard and update your `.p10k.zsh`
 If using VS Code, set the terminal font in settings:
 
 ```json
-"terminal.integrated.fontFamily": "Meslo LG M for Powerline",
+"terminal.integrated.fontFamily": "MesloLGS NF",
 "terminal.integrated.fontSize": 12
 ```
 
