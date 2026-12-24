@@ -1,5 +1,7 @@
-anaconda
+alt-tab
 dbeaver-community
 gcloud-cli
+iterm2
 maccy
 rectangle
+visual-studio-code

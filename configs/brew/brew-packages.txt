@@ -2,6 +2,7 @@ age
 awscli
 bat
 eza
+gh
 go
 jq
 nvm
